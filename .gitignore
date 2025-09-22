@@ -1,0 +1,32 @@
+## Archivos de compilación
+bin/
+obj/
+out/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## Configuración de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Archivos de NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.nuget/
+
+## Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+## Configuración local
+appsettings.Development.json
+appsettings.Local.json
